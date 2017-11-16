@@ -1,0 +1,16 @@
+# General
+This status Indicator is a Win 10 IoT / Raspberry Pi based project to make certain states visible for others.
+
+![Sample Setup (LED strip is from type APA102)](https://github.com/Gustice/Public-Status-Indicator/blob/master/Design/Image.jpg)
+
+To run this project you need at least:
+- a Raspberry pi with installed Windows 10 IoT
+- a LED-Strip with LEDs of Type APA102 (connected to SPI0 Port)
+- the LCD-Display is optional
+
+
+It supports idle, waiting, successful and failed states and illustrates these states by displaying dynamic effects on a connected LED strip.
+
+# Visualization
+The different states behave different to emphasis the locked state.
+![Visualization of IdleState](https://github.com/Gustice/Public-Status-Indicator/blob/master/Design/Screenshot_StateProcessing.jpg)
