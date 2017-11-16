@@ -14,3 +14,14 @@ It supports idle, waiting, successful and failed states and illustrates these st
 # Visualization
 The different states behave different to emphasis the locked state.
 ![Visualization of IdleState](https://github.com/Gustice/Public-Status-Indicator/blob/master/Design/Screenshot_StateProcessing.jpg)
+
+## Idle
+In idle the LED show just a moderate static gray value. That’s it.
+
+## InProcess
+A Gaussian pulse pattern is moving around the circle
+
+## Good
+In this state all LED pulse moderately, followed by a pause.
+## Bad
+In this state all LED pulse three times, followed by a short pause.
