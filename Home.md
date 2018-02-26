@@ -36,7 +36,7 @@ In this state all LED pulse three times, followed by a short pause.
 ## Blame
 In this state a certain direction can be approached by an blazing eye.
 
-#Controlling
+# Controlling
 The device can be controlled via Rest-API (Ethernet) if the display is not attached.
 
 # Design
