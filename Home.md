@@ -36,6 +36,7 @@ In this state all LED pulse three times, followed by a short pause.
 ## Blame
 In this state a certain direction can be approached by an blazing eye.
 
-## Design
+# Design
 In our opinion the best design for the indicator is something like what is shown in the following picture.
+
 ![Design suggestion](https://github.com/Gustice/Public-Status-Indicator/blob/master/Design/CAD/Indicator%20Design.png)
