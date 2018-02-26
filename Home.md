@@ -36,6 +36,9 @@ In this state all LED pulse three times, followed by a short pause.
 ## Blame
 In this state a certain direction can be approached by an blazing eye.
 
+#Controlling
+The device can be controlled via Rest-API (Ethernet) if the display is not attached.
+
 # Design
 In our opinion the best design for the indicator is something like what is shown in the following picture.
 
