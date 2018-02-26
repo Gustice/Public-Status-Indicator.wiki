@@ -26,5 +26,12 @@ A Gaussian pulse pattern is moving around the circle
 
 ## Good
 In this state all LED pulse moderately, followed by a pause.
+
+## Unstable
+In this state the LED is pulsed two times, one pulse is displayed in green the second one in yellow. This shows for example that not all issues are solved, but it's already useful.
+
 ## Bad
 In this state all LED pulse three times, followed by a short pause.
+
+## Blame
+In this state a certain direction can be approached by an blazing eye.
