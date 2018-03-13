@@ -18,6 +18,10 @@ The different states behave different to emphasis the locked state.
 See this short video for a small impression: 
 [All states](https://youtu.be/i1epTyycgEI)
 
+See this video for the blaming profile:
+[Blaming profile](https://youtu.be/fYog4V1q88w)
+
+
 ## Idle
 In idle the LED show just a moderate static gray value. That’s it.
 
