@@ -16,7 +16,7 @@ The different states behave different to emphasis the locked state.
 ![Visualization of IdleState](https://github.com/Gustice/Public-Status-Indicator/blob/master/Design/Screenshot_StateProcessing.jpg)
 
 See this short video for a small impression: 
-[All states](https://www.youtube.com/watch?v=yXJTANdVLco)
+[All states](https://youtu.be/i1epTyycgEI)
 
 ## Idle
 In idle the LED show just a moderate static gray value. That’s it.
