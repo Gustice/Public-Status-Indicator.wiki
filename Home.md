@@ -47,4 +47,5 @@ The device can be controlled via RestAPI (Ethernet) if the display is not attach
 In our opinion the best design for the indicator is something like what is shown in the following picture.
 
 ![Design suggestion](https://github.com/Gustice/Public-Status-Indicator/blob/master/Design/CAD/Indicator%20Design.png)
+
 CAD-Files are given in: [CAD-Files](https://github.com/Gustice/Public-Status-Indicator/tree/master/Design/CAD)
